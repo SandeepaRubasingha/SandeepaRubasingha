@@ -48,7 +48,7 @@
 
   <!-- rotating roles -->
   <text x="500" y="205" text-anchor="middle" class="role" opacity="1">
-    ICT Undergraduate @ Uva Wellassa University
+    ICT Undergraduate at Uva Wellassa University
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0000;0.0200;0.1229;0.1429;1" dur="18.2s" repeatCount="indefinite"/>
     <animate attributeName="y" values="215;215;205;205;195;195" keyTimes="0;0.0000;0.0200;0.1229;0.1429;1" dur="18.2s" repeatCount="indefinite"/>
   </text>
@@ -68,12 +68,12 @@
     <animate attributeName="y" values="215;215;205;205;195;195" keyTimes="0;0.4286;0.4486;0.5514;0.5714;1" dur="18.2s" repeatCount="indefinite"/>
   </text>
   <text x="500" y="205" text-anchor="middle" class="role" opacity="0">
-    Frontend Developer | React &amp; Next.js
+    Frontend Developer |
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5714;0.5914;0.6943;0.7143;1" dur="18.2s" repeatCount="indefinite"/>
     <animate attributeName="y" values="215;215;205;205;195;195" keyTimes="0;0.5714;0.5914;0.6943;0.7143;1" dur="18.2s" repeatCount="indefinite"/>
   </text>
   <text x="500" y="205" text-anchor="middle" class="role" opacity="0">
-    QA &amp; Testing Minded
+    Quality Assurance 
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.7143;0.7343;0.8371;0.8571;1" dur="18.2s" repeatCount="indefinite"/>
     <animate attributeName="y" values="215;215;205;205;195;195" keyTimes="0;0.7143;0.7343;0.8371;0.8571;1" dur="18.2s" repeatCount="indefinite"/>
   </text>
