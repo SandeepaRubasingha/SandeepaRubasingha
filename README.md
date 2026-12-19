@@ -23,7 +23,7 @@
 
 <img align="right" width="320" alt="coding" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
 
-<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="26" alt="wave"/> **Hi, I'm YOUR NAME!**
+<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="26" alt="wave"/> **Hi, I'm SANDEEPA RUBASINGHA !**
 
 I'm an **Information and Communication Technology (ICT) undergraduate** at **Uva Wellassa University of Sri Lanka**, passionate about **technology, data-driven solutions, business intelligence, and software engineering**.
 
