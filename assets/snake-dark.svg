@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 875 155" width="100%" role="img" aria-label="contribution snake">
+  <defs>
+    <pattern id="cells" x="24" y="24" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="11" height="11" rx="2" fill="#161b22"/>
+    </pattern>
+    <path id="p" d="M29.5,29.5 V125.5 H45.5 V29.5 H61.5 V125.5 H77.5 V29.5 H93.5 V125.5 H109.5 V29.5 H125.5 V125.5 H141.5 V29.5 H157.5 V125.5 H173.5 V29.5 H189.5 V125.5 H205.5 V29.5 H221.5 V125.5 H237.5 V29.5 H253.5 V125.5 H269.5 V29.5 H285.5 V125.5 H301.5 V29.5 H317.5 V125.5 H333.5 V29.5 H349.5 V125.5 H365.5 V29.5 H381.5 V125.5 H397.5 V29.5 H413.5 V125.5 H429.5 V29.5 H445.5 V125.5 H461.5 V29.5 H477.5 V125.5 H493.5 V29.5 H509.5 V125.5 H525.5 V29.5 H541.5 V125.5 H557.5 V29.5 H573.5 V125.5 H589.5 V29.5 H605.5 V125.5 H621.5 V29.5 H637.5 V125.5 H653.5 V29.5 H669.5 V125.5 H685.5 V29.5 H701.5 V125.5 H717.5 V29.5 H733.5 V125.5 H749.5 V29.5 H765.5 V125.5 H781.5 V29.5 H797.5 V125.5 H813.5 V29.5 H829.5 V125.5 H845.5 V29.5" fill="none"/>
+  </defs>
+  <rect x="24" y="24" width="827" height="107" fill="url(#cells)"/>
+  <rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="#a855f7">
+    <animateMotion dur="45s" begin="0s" repeatCount="indefinite"><mpath href="#p"/></animateMotion>
+  </rect>
+  <rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="#9333ea">
+    <animateMotion dur="45s" begin="-0.45s" repeatCount="indefinite"><mpath href="#p"/></animateMotion>
+  </rect>
+  <rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="#8b5cf6">
+    <animateMotion dur="45s" begin="-0.9s" repeatCount="indefinite"><mpath href="#p"/></animateMotion>
+  </rect>
+  <rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="#7c3aed">
+    <animateMotion dur="45s" begin="-1.35s" repeatCount="indefinite"><mpath href="#p"/></animateMotion>
+  </rect>
+  <rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="#6d28d9">
+    <animateMotion dur="45s" begin="-1.8s" repeatCount="indefinite"><mpath href="#p"/></animateMotion>
+  </rect>
+  <rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="#6d28d9">
+    <animateMotion dur="45s" begin="-2.25s" repeatCount="indefinite"><mpath href="#p"/></animateMotion>
+  </rect>
+  <rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="#5b21b6">
+    <animateMotion dur="45s" begin="-2.7s" repeatCount="indefinite"><mpath href="#p"/></animateMotion>
+  </rect>
+  <rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="#5b21b6">
+    <animateMotion dur="45s" begin="-3.15s" repeatCount="indefinite"><mpath href="#p"/></animateMotion>
+  </rect>
+</svg>
