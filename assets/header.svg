@@ -39,7 +39,7 @@
 
   <!-- title -->
   <g clip-path="url(#reveal)">
-    <text x="500" y="105" text-anchor="middle" class="name" fill="url(#name)">YOUR NAME</text>
+    <text x="500" y="105" text-anchor="middle" class="name" fill="url(#name)">SANDEEPA RUBASINGHA</text>
   </g>
   <text x="500" y="148" text-anchor="middle" class="sub" opacity="1">
     Turning Data into Decisions &amp; Ideas into Interfaces
