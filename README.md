@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:1e3a8a,100:7c3aed&height=270&section=header&text=YOUR%20NAME&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Turning%20Data%20into%20Decisions%20%26%20Ideas%20into%20Interfaces&descAlignY=58&descSize=18&descColor=bae6fd" width="100%" alt="header"/>
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/header.svg" width="100%" alt="header"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=50&lines=%F0%9F%8E%93+ICT+Undergraduate+%40+Uva+Wellassa+University;%F0%9F%93%8B+Aspiring+Business+Analyst;%F0%9F%93%8A+Data+Analytics+%26+BI+Enthusiast;%F0%9F%A4%96+Machine+Learning+Learner;%F0%9F%92%BB+Frontend+Developer+%7C+React+%26+Next.js;%F0%9F%90%9E+QA+%26+Testing+Minded;%F0%9F%9A%80+Open+to+Internships" alt="Typing SVG"/>
-</a>
-
-<br/><br/>
+<br/>
 
 ![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS-22c55e?style=for-the-badge&labelColor=0f172a)
 ![Location](https://img.shields.io/badge/BASED%20IN-SRI%20LANKA-38bdf8?style=for-the-badge&labelColor=0f172a)
@@ -17,13 +13,15 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8)](https://your-portfolio-link.com)
-[![GitHub](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Follow&style=for-the-badge&logo=github&labelColor=181717&color=0f172a)](https://github.com/YOUR_GITHUB_USERNAME)
+[![Followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Follow&style=for-the-badge&logo=github&labelColor=181717&color=0f172a)](https://github.com/YOUR_GITHUB_USERNAME)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,100:a78bfa&height=3&section=header" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider.svg" width="100%" alt=""/>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e3a8a,100:7c3aed&height=70&section=header&text=About%20Me&fontSize=28&fontColor=ffffff" width="100%" alt="About Me"/>
+## 👋 About Me
+
+<img align="right" width="320" alt="coding" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
 
 <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="26" alt="wave"/> **Hi, I'm YOUR NAME!**
 
@@ -46,7 +44,11 @@ const me = {
 };
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e3a8a,100:7c3aed&height=70&section=header&text=What%20I%20Do&fontSize=28&fontColor=ffffff" width="100%" alt="What I Do"/>
+<br clear="right"/>
+
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider.svg" width="100%" alt=""/>
+
+## 🧭 What I Do
 
 <div align="center">
 <table>
@@ -106,7 +108,9 @@ mindmap
       Bug Reports
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e3a8a,100:7c3aed&height=70&section=header&text=Tech%20Arsenal&fontSize=28&fontColor=ffffff" width="100%" alt="Tech Arsenal"/>
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider.svg" width="100%" alt=""/>
+
+## 🛠️ Tech Arsenal
 
 <div align="center">
 
@@ -138,7 +142,9 @@ mindmap
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e3a8a,100:7c3aed&height=70&section=header&text=How%20I%20Work&fontSize=28&fontColor=ffffff" width="100%" alt="How I Work"/>
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider.svg" width="100%" alt=""/>
+
+## 🗺️ How I Work
 
 ```mermaid
 flowchart LR
@@ -150,7 +156,9 @@ flowchart LR
     F -.feedback.-> A
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e3a8a,100:7c3aed&height=70&section=header&text=Featured%20Projects&fontSize=28&fontColor=ffffff" width="100%" alt="Featured Projects"/>
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider.svg" width="100%" alt=""/>
+
+## 🚀 Featured Projects
 
 <!-- Replace these with your real projects. Add a screenshot or GIF in each card for a big visual boost. -->
 
@@ -199,7 +207,21 @@ flowchart LR
 </table>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e3a8a,100:7c3aed&height=70&section=header&text=Currently&fontSize=28&fontColor=ffffff" width="100%" alt="Currently"/>
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider.svg" width="100%" alt=""/>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg"/>
+</picture>
+</div>
+
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider.svg" width="100%" alt=""/>
+
+## 🎯 Currently
 
 <div align="center">
 
@@ -207,11 +229,15 @@ flowchart LR
 |:---:|:---:|:---:|
 | Data dashboards and ML mini-projects | Advanced SQL, ML model tuning, Next.js | Internships in BA, Data, ML, Frontend and QA |
 
+<br/>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&lines=%22Without+data%2C+you're+just+another+person+with+an+opinion.%22;%E2%80%94+W.+Edwards+Deming" alt="quote"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e3a8a,100:7c3aed&height=70&section=header&text=Let's%20Connect&fontSize=28&fontColor=ffffff" width="100%" alt="Let's Connect"/>
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/divider.svg" width="100%" alt=""/>
+
+## 📫 Let's Connect
 
 <div align="center">
 
@@ -221,8 +247,8 @@ flowchart LR
 [![Email](https://img.shields.io/badge/Send%20me-an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Visit%20my-Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8)](https://your-portfolio-link.com)
 
-**✨ Thanks for visiting. Let's build, analyze, and grow together! ✨**
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,55:1e3a8a,100:0f172a&height=140&section=footer&animation=twinkling" width="100%" alt="footer"/>
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/assets/footer.svg" width="100%" alt="footer"/>
 
 </div>
